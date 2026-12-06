@@ -1,0 +1,7 @@
+data/raw/**
+!data/raw/Sentences_AllAgree.txt
+data/tmp/**
+data/old/**
+data/news_new.parquet
+old/**
+plots/**
